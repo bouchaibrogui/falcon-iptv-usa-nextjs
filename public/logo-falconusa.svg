@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 86" width="380" height="86" role="img" aria-label="Falcon IPTV USA logo">
+  <!-- Wing + star icon mark -->
+  <g>
+    <path d="M6 60 C 20 28, 45 10, 80 6 C 60 21, 48 33, 40 47 C 29 43, 15 50, 6 60 Z" fill="#1f4e79"/>
+    <path d="M10 69 C 26 47, 48 33, 82 29 C 63 43, 51 55, 45 65 C 33 63, 20 65, 10 69 Z" fill="#3d7ab8"/>
+    <path d="M14 78 C 30 61, 52 51, 84 49 C 65 61, 55 71, 51 79 C 38 77, 24 77, 14 78 Z" fill="#ffa51f"/>
+    <polygon points="70,4 72.7,12.2 81.4,12.4 74.6,17.5 77,25.6 70,21.2 63,25.6 65.4,17.5 58.6,12.4 67.3,12.2" fill="#b91c1c"/>
+  </g>
+  <!-- Wordmark -->
+  <text x="96" y="42" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="800" letter-spacing="2" fill="#0b2a4a">FALCON</text>
+  <text x="97" y="70" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="800" letter-spacing="7" fill="#e07b00">IPTV USA</text>
+</svg>
