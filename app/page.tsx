@@ -95,7 +95,7 @@ const INSTALL_STEPS = [
   { n: '1', t: 'Buy or start the free trial', d: 'Message us on WhatsApp — activation takes a few minutes, no card details needed for the trial.' },
   { n: '2', t: 'Install the player app', d: 'Firestick: IBO Pro Player via Downloader (ask on WhatsApp for the current code). Smart TV, Android, iOS and more.' },
   { n: '3', t: 'Send your MAC + key', d: 'Open the app, copy the MAC address and key from the screen, and send them to us on WhatsApp.' },
-  { n: '4', t: 'We activate your playlist', d: 'We switch your channels on, usually within minutes, and message you when it is ready.' },
+  { n: '4', t: 'We activate your playlist', d: 'We switch your channels on right away, and message you when it is ready.' },
   { n: '5', t: 'Restart the app and watch', d: 'The channels and the TV guide load by themselves. Pick a game and enjoy.' },
 ];
 
